@@ -1,0 +1,501 @@
+﻿Ma_nguoi_tra_loi,Tuoi,Gioi_tinh,Khu_vuc,Tinh_thanh,Tinh_trang_hoc_tap_lam_viec,Kinh_nghiem_tap,Tong_gio_tap_moi_tuan,Muc_tieu_tap_luyen
+VN0001,24,Nữ,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0002,19,Nữ,Miền Trung,Khánh Hòa,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0003,25,Nữ,Miền Bắc,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0004,22,Nam,Miền Bắc,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0005,16,Nam,Miền Nam,Cần Thơ,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0006,29,Nữ,Miền Trung,Huế,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0007,23,Nam,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0008,24,Nữ,Miền Bắc,Bắc Ninh,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0009,16,Nam,Miền Nam,Cần Thơ,Sinh viên,1–2 năm,3.0,Tăng sức mạnh
+VN0010,19,Nam,Miền Trung,Tỉnh/thành khác,Đi làm,Trên 2 năm,3.0,Khác
+VN0011,19,Nam,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0012,27,Nữ,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0013,22,Nam,Miền Trung,Đà Nẵng,Sinh viên,1–2 năm,3.0,Phát triển cơ bắp
+VN0014,25,Nam,Miền Nam,Cần Thơ,Sinh viên,Dưới 3 tháng,3.0,"Kỹ năng (muscle-up, planche...)"
+VN0015,19,Nam,Miền Trung,Nghệ An,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0016,17,Nam,Miền Bắc,Bắc Ninh,Học sinh,3–6 tháng,1.67,Khác
+VN0017,20,Nam,Miền Nam,Đồng Nai,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0018,15,Nữ,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0019,25,Nam,Miền Bắc,Bắc Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0020,21,Nữ,Miền Trung,Khánh Hòa,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0021,23,Nữ,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0022,18,Nam,Miền Nam,TP. Hồ Chí Minh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0023,29,Nam,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0024,26,Nam,Miền Nam,TP. Hồ Chí Minh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0025,24,Nam,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0026,17,Nam,Miền Bắc,Quảng Ninh,Học sinh,3–6 tháng,3.75,Tăng sức mạnh
+VN0027,19,Nữ,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0028,15,Khác/Không muốn trả lời,Miền Trung,Khánh Hòa,Học sinh,Dưới 3 tháng,1.0,Sức khỏe tổng thể
+VN0029,16,Nữ,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0030,22,Nam,Miền Trung,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0031,23,Nữ,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0032,29,Nữ,Miền Nam,Bình Dương,Đi làm,Trên 2 năm,8.75,Tăng sức mạnh
+VN0033,18,Nam,Miền Nam,Đồng Nai,Học sinh,3–6 tháng,2.25,"Kỹ năng (muscle-up, planche...)"
+VN0034,19,Nữ,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0035,19,Nam,Miền Trung,Đà Nẵng,Sinh viên,3–6 tháng,1.25,Sức khỏe tổng thể
+VN0036,17,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,6–12 tháng,0.67,Phát triển cơ bắp
+VN0037,16,Nam,Miền Trung,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0038,20,Nam,Miền Trung,Đà Nẵng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0039,17,Nam,Miền Trung,Huế,Học sinh,1–2 năm,6.0,"Kỹ năng (muscle-up, planche...)"
+VN0040,22,Nữ,Miền Bắc,Hà Nội,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0041,19,Khác/Không muốn trả lời,Miền Bắc,Hải Phòng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0042,25,Nam,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0043,22,Nữ,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0044,18,Khác/Không muốn trả lời,Miền Nam,Đồng Nai,Học sinh,Dưới 3 tháng,3.0,Tăng sức mạnh
+VN0045,25,Nam,Miền Bắc,Hà Nội,Khác,Dưới 3 tháng,1.0,Phát triển cơ bắp
+VN0046,24,Nam,Miền Trung,Tỉnh/thành khác,Đi làm,Dưới 3 tháng,1.0,Phát triển cơ bắp
+VN0047,19,Nam,Miền Bắc,Quảng Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0048,18,Nam,Miền Nam,Cần Thơ,Học sinh,Trên 2 năm,1.0,Khác
+VN0049,22,Nữ,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Trên 2 năm,4.0,Sức khỏe tổng thể
+VN0050,16,Nam,Miền Bắc,Quảng Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0051,17,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0052,15,Nam,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0053,24,Nam,Miền Bắc,Quảng Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0054,22,Nữ,Miền Bắc,Hải Phòng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0055,22,Nam,Miền Bắc,Quảng Ninh,Sinh viên,Trên 2 năm,1.5,"Kỹ năng (muscle-up, planche...)"
+VN0056,24,Nam,Miền Nam,Đồng Nai,Đi làm,1–2 năm,1.5,Giảm căng thẳng
+VN0057,19,Nam,Miền Nam,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0058,21,Nam,Miền Bắc,Hà Nội,Sinh viên,Dưới 3 tháng,2.0,Sức khỏe tổng thể
+VN0059,16,Nam,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0060,16,Nam,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0061,22,Nam,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0062,20,Nam,Miền Nam,Bình Dương,Sinh viên,Dưới 3 tháng,6.0,Sức khỏe tổng thể
+VN0063,21,Nữ,Miền Bắc,Hải Phòng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0064,23,Nữ,Miền Nam,TP. Hồ Chí Minh,Đi làm,Dưới 3 tháng,3.5,Tăng sức mạnh
+VN0065,21,Nữ,Miền Trung,Khánh Hòa,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0066,20,Nữ,Miền Nam,Đồng Nai,Sinh viên,1–2 năm,9.0,"Kỹ năng (muscle-up, planche...)"
+VN0067,20,Nữ,Miền Trung,Tỉnh/thành khác,Sinh viên,6–12 tháng,1.5,Phát triển cơ bắp
+VN0068,18,Nam,Miền Nam,Cần Thơ,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0069,15,Nam,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0070,19,Nam,Miền Trung,Đà Nẵng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0071,17,Nam,Miền Nam,Đồng Nai,Sinh viên,3–6 tháng,3.0,Sức khỏe tổng thể
+VN0072,19,Nữ,Miền Nam,Đồng Nai,Sinh viên,1–2 năm,3.0,"Kỹ năng (muscle-up, planche...)"
+VN0073,25,Nam,Miền Trung,Huế,Đi làm,1–2 năm,5.0,Tăng sức mạnh
+VN0074,17,Nữ,Miền Nam,Cần Thơ,Học sinh,3–6 tháng,1.0,Sức khỏe tổng thể
+VN0075,15,Nữ,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0076,18,Nam,Miền Trung,Khánh Hòa,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0077,18,Nữ,Miền Nam,TP. Hồ Chí Minh,Học sinh,6–12 tháng,3.0,Khác
+VN0078,22,Nam,Miền Trung,Tỉnh/thành khác,Sinh viên,6–12 tháng,2.5,"Kỹ năng (muscle-up, planche...)"
+VN0079,20,Nữ,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0080,24,Nam,Miền Trung,Nghệ An,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0081,22,Nam,Miền Bắc,Bắc Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0082,19,Nam,Miền Nam,Tỉnh/thành khác,Đi làm,Trên 2 năm,5.0,"Kỹ năng (muscle-up, planche...)"
+VN0083,24,Nam,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0084,16,Nam,Miền Nam,Bình Dương,Học sinh,3–6 tháng,3.75,Sức khỏe tổng thể
+VN0085,15,Nữ,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0086,16,Nữ,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0087,23,Nam,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0088,19,Nam,Miền Nam,TP. Hồ Chí Minh,Sinh viên,3–6 tháng,1.67,Phát triển cơ bắp
+VN0089,16,Nam,Miền Trung,Huế,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0090,20,Nam,Miền Trung,Nghệ An,Sinh viên,Dưới 3 tháng,2.0,Giảm căng thẳng
+VN0091,16,Nữ,Miền Bắc,Hải Phòng,Học sinh,1–2 năm,5.25,Giảm căng thẳng
+VN0092,22,Nam,Miền Nam,Bình Dương,Sinh viên,Dưới 3 tháng,5.0,Sức khỏe tổng thể
+VN0093,19,Nam,Miền Bắc,Quảng Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0094,19,Nam,Miền Bắc,Hải Phòng,Đi làm,3–6 tháng,3.0,Giảm căng thẳng
+VN0095,18,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0096,21,Nam,Miền Trung,Khánh Hòa,Sinh viên,Dưới 3 tháng,3.0,Khác
+VN0097,18,Nữ,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0098,16,Nữ,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0099,16,Khác/Không muốn trả lời,Miền Nam,TP. Hồ Chí Minh,Học sinh,3–6 tháng,4.0,Tăng sức mạnh
+VN0100,29,Nữ,Miền Bắc,Hải Phòng,Đi làm,1–2 năm,3.75,Sức khỏe tổng thể
+VN0101,26,Nam,Miền Bắc,Hải Phòng,Đi làm,Trên 2 năm,9.0,Sức khỏe tổng thể
+VN0102,22,Nữ,Miền Trung,Đà Nẵng,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0103,17,Nữ,Miền Nam,TP. Hồ Chí Minh,Học sinh,3–6 tháng,4.0,Khác
+VN0104,29,Nữ,Miền Nam,Đồng Nai,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0105,24,Nữ,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0106,23,Nữ,Miền Nam,Bình Dương,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0107,19,Nữ,Miền Bắc,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0108,18,Nam,Miền Trung,Huế,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0109,16,Nữ,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0110,26,Nam,Miền Bắc,Hải Phòng,Đi làm,3–6 tháng,4.0,Sức khỏe tổng thể
+VN0111,19,Nam,Miền Bắc,Bắc Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0112,17,Nữ,Miền Trung,Khánh Hòa,Đi làm,3–6 tháng,1.5,Sức khỏe tổng thể
+VN0113,18,Nữ,Miền Nam,TP. Hồ Chí Minh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0114,21,Khác/Không muốn trả lời,Miền Nam,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0115,17,Nam,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0116,25,Nữ,Miền Bắc,Bắc Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0117,23,Nữ,Miền Bắc,Quảng Ninh,Khác,6–12 tháng,3.0,"Kỹ năng (muscle-up, planche...)"
+VN0118,23,Nam,Miền Nam,Cần Thơ,Đi làm,Dưới 3 tháng,3.75,Tăng sức mạnh
+VN0119,19,Nam,Miền Bắc,Hà Nội,Sinh viên,1–2 năm,5.0,Giảm căng thẳng
+VN0120,21,Nam,Miền Nam,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0121,21,Nữ,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0122,22,Nam,Miền Bắc,Tỉnh/thành khác,Sinh viên,Dưới 3 tháng,1.5,Tăng sức mạnh
+VN0123,16,Khác/Không muốn trả lời,Miền Nam,Đồng Nai,Đi làm,Trên 2 năm,3.0,Sức khỏe tổng thể
+VN0124,19,Nam,Miền Bắc,Quảng Ninh,Đi làm,Dưới 3 tháng,1.0,"Kỹ năng (muscle-up, planche...)"
+VN0125,15,Nữ,Miền Trung,Nghệ An,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0126,20,Nam,Miền Nam,Tỉnh/thành khác,Sinh viên,Dưới 3 tháng,3.75,Sức khỏe tổng thể
+VN0127,18,Nữ,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0128,16,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0129,16,Nam,Miền Nam,Đồng Nai,Học sinh,Dưới 3 tháng,2.0,Tăng sức mạnh
+VN0130,21,Nữ,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0131,17,Nữ,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0132,27,Nữ,Miền Nam,Đồng Nai,Đi làm,1–2 năm,3.0,Tăng sức mạnh
+VN0133,21,Nam,Miền Bắc,Quảng Ninh,Sinh viên,1–2 năm,9.0,Giảm căng thẳng
+VN0134,18,Nam,Miền Nam,TP. Hồ Chí Minh,Học sinh,Dưới 3 tháng,1.0,"Kỹ năng (muscle-up, planche...)"
+VN0135,21,Nam,Miền Nam,Cần Thơ,Sinh viên,Dưới 3 tháng,3.0,Phát triển cơ bắp
+VN0136,15,Nam,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0137,28,Nữ,Miền Trung,Nghệ An,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0138,20,Nữ,Miền Trung,Nghệ An,Sinh viên,1–2 năm,2.5,Tăng sức mạnh
+VN0139,24,Nữ,Miền Bắc,Bắc Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0140,16,Nữ,Miền Nam,Đồng Nai,Học sinh,Dưới 3 tháng,1.5,Tăng sức mạnh
+VN0141,20,Nữ,Miền Trung,Nghệ An,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0142,20,Nữ,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0143,27,Nam,Miền Nam,Đồng Nai,Đi làm,Trên 2 năm,6.0,Tăng sức mạnh
+VN0144,21,Nam,Miền Nam,Đồng Nai,Học sinh,1–2 năm,3.75,Sức khỏe tổng thể
+VN0145,20,Nữ,Miền Trung,Khánh Hòa,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0146,17,Nữ,Miền Trung,Nghệ An,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0147,18,Nam,Miền Nam,Cần Thơ,Học sinh,Dưới 3 tháng,3.0,Tăng sức mạnh
+VN0148,20,Nam,Miền Nam,Tỉnh/thành khác,Sinh viên,6–12 tháng,1.5,"Kỹ năng (muscle-up, planche...)"
+VN0149,19,Nữ,Miền Trung,Tỉnh/thành khác,Sinh viên,Trên 2 năm,4.0,"Kỹ năng (muscle-up, planche...)"
+VN0150,15,Nam,Miền Nam,TP. Hồ Chí Minh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0151,25,Nam,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0152,26,Nữ,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0153,16,Nữ,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0154,20,Nam,Miền Bắc,Quảng Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0155,16,Nữ,Miền Nam,TP. Hồ Chí Minh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0156,22,Nam,Miền Bắc,Tỉnh/thành khác,Sinh viên,Dưới 3 tháng,2.0,Phát triển cơ bắp
+VN0157,18,Nữ,Miền Bắc,Quảng Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0158,22,Nam,Miền Bắc,Tỉnh/thành khác,Sinh viên,1–2 năm,4.0,Khác
+VN0159,23,Nam,Miền Trung,Khánh Hòa,Đi làm,6–12 tháng,1.5,Phát triển cơ bắp
+VN0160,23,Nam,Miền Nam,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0161,16,Nam,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0162,27,Nữ,Miền Nam,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0163,17,Nam,Miền Nam,TP. Hồ Chí Minh,Sinh viên,6–12 tháng,1.5,Sức khỏe tổng thể
+VN0164,15,Nam,Miền Bắc,Hải Phòng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0165,20,Nam,Miền Bắc,Hà Nội,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0166,19,Nữ,Miền Nam,Đồng Nai,Sinh viên,Dưới 3 tháng,1.5,Sức khỏe tổng thể
+VN0167,25,Nữ,Miền Nam,Cần Thơ,Đi làm,6–12 tháng,3.75,Sức khỏe tổng thể
+VN0168,24,Khác/Không muốn trả lời,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0169,18,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,Dưới 3 tháng,1.5,Sức khỏe tổng thể
+VN0170,28,Nam,Miền Bắc,Quảng Ninh,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0171,18,Nam,Miền Trung,Khánh Hòa,Học sinh,3–6 tháng,2.5,Sức khỏe tổng thể
+VN0172,20,Nam,Miền Nam,Tỉnh/thành khác,Sinh viên,6–12 tháng,3.75,Tăng sức mạnh
+VN0173,17,Khác/Không muốn trả lời,Miền Bắc,Bắc Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0174,27,Nữ,Miền Nam,Bình Dương,Đi làm,3–6 tháng,4.0,"Kỹ năng (muscle-up, planche...)"
+VN0175,16,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0176,15,Nam,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0177,19,Nữ,Miền Trung,Khánh Hòa,Sinh viên,3–6 tháng,3.0,Tăng sức mạnh
+VN0178,30,Nam,Miền Trung,Huế,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0179,26,Nam,Miền Bắc,Hải Phòng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0180,23,Nam,Miền Bắc,Hà Nội,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0181,26,Nam,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0182,26,Nam,Miền Bắc,Hà Nội,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0183,20,Nam,Miền Bắc,Quảng Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0184,18,Nam,Miền Bắc,Hà Nội,Học sinh,Trên 2 năm,6.0,Giảm căng thẳng
+VN0185,24,Nữ,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0186,22,Nam,Miền Nam,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0187,19,Nam,Miền Trung,Khánh Hòa,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0188,16,Nữ,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0189,23,Nữ,Miền Bắc,Hà Nội,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0190,17,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0191,27,Nam,Miền Trung,Đà Nẵng,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0192,17,Nữ,Miền Trung,Khánh Hòa,Học sinh,1–2 năm,2.33,Giảm căng thẳng
+VN0193,16,Nam,Miền Nam,Cần Thơ,Học sinh,1–2 năm,1.33,Sức khỏe tổng thể
+VN0194,25,Nam,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0195,16,Nữ,Miền Nam,Cần Thơ,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0196,17,Nam,Miền Bắc,Hà Nội,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0197,21,Nữ,Miền Bắc,Hải Phòng,Sinh viên,6–12 tháng,2.0,Sức khỏe tổng thể
+VN0198,26,Nam,Miền Nam,Tỉnh/thành khác,Khác,3–6 tháng,5.0,Giảm căng thẳng
+VN0199,17,Nữ,Miền Bắc,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0200,18,Nam,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0201,24,Nam,Miền Nam,Tỉnh/thành khác,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0202,29,Nam,Miền Nam,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0203,20,Nam,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0204,16,Nữ,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0205,15,Nam,Miền Bắc,Hải Phòng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0206,17,Nam,Miền Bắc,Quảng Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0207,16,Nữ,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0208,22,Nữ,Miền Trung,Tỉnh/thành khác,Sinh viên,6–12 tháng,3.5,Sức khỏe tổng thể
+VN0209,16,Nam,Miền Bắc,Bắc Ninh,Học sinh,Dưới 3 tháng,3.0,Tăng sức mạnh
+VN0210,20,Nam,Miền Trung,Huế,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0211,22,Khác/Không muốn trả lời,Miền Nam,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0212,21,Nữ,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0213,17,Nữ,Miền Nam,Bình Dương,Học sinh,3–6 tháng,5.0,Tăng sức mạnh
+VN0214,24,Nữ,Miền Trung,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0215,23,Nữ,Miền Bắc,Bắc Ninh,Đi làm,Trên 2 năm,2.0,Sức khỏe tổng thể
+VN0216,23,Nam,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0217,16,Nam,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0218,16,Nam,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0219,27,Nữ,Miền Nam,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0220,19,Nữ,Miền Bắc,Bắc Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0221,18,Nam,Miền Bắc,Quảng Ninh,Học sinh,3–6 tháng,4.5,Sức khỏe tổng thể
+VN0222,20,Nam,Miền Bắc,Hải Phòng,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0223,22,Nam,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0224,28,Nữ,Miền Nam,Cần Thơ,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0225,18,Nam,Miền Bắc,Quảng Ninh,Học sinh,Trên 2 năm,3.0,Giảm căng thẳng
+VN0226,27,Nam,Miền Nam,Cần Thơ,Đi làm,1–2 năm,5.0,Sức khỏe tổng thể
+VN0227,15,Nam,Miền Trung,Nghệ An,Học sinh,1–2 năm,2.0,"Kỹ năng (muscle-up, planche...)"
+VN0228,20,Nam,Miền Trung,Huế,Đi làm,1–2 năm,3.0,Sức khỏe tổng thể
+VN0229,21,Nam,Miền Nam,Cần Thơ,Sinh viên,6–12 tháng,5.0,Khác
+VN0230,16,Nam,Miền Bắc,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0231,16,Nam,Miền Bắc,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0232,19,Nam,Miền Nam,Bình Dương,Sinh viên,1–2 năm,2.0,"Kỹ năng (muscle-up, planche...)"
+VN0233,29,Nam,Miền Bắc,Quảng Ninh,Đi làm,Dưới 3 tháng,3.0,Tăng sức mạnh
+VN0234,21,Nam,Miền Nam,TP. Hồ Chí Minh,Sinh viên,6–12 tháng,0.33,Tăng sức mạnh
+VN0235,27,Nam,Miền Bắc,Bắc Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0236,24,Nữ,Miền Bắc,Bắc Ninh,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0237,19,Nam,Miền Bắc,Hải Phòng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0238,24,Nam,Miền Trung,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0239,15,Nam,Miền Bắc,Tỉnh/thành khác,Đi làm,Trên 2 năm,6.0,Phát triển cơ bắp
+VN0240,16,Nam,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0241,25,Nam,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0242,24,Nam,Miền Trung,Huế,Đi làm,1–2 năm,5.0,Sức khỏe tổng thể
+VN0243,17,Nữ,Miền Trung,Tỉnh/thành khác,Học sinh,6–12 tháng,6.0,"Kỹ năng (muscle-up, planche...)"
+VN0244,20,Nam,Miền Bắc,Bắc Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0245,21,Nam,Miền Trung,Khánh Hòa,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0246,25,Nam,Miền Bắc,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0247,21,Nam,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0248,19,Nam,Miền Bắc,Hà Nội,Sinh viên,6–12 tháng,3.75,Tăng sức mạnh
+VN0249,19,Nữ,Miền Nam,TP. Hồ Chí Minh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0250,19,Nữ,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0251,22,Nam,Miền Bắc,Hải Phòng,Đi làm,1–2 năm,2.5,"Kỹ năng (muscle-up, planche...)"
+VN0252,25,Nam,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0253,19,Nam,Miền Bắc,Hà Nội,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0254,17,Nam,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0255,17,Nữ,Miền Bắc,Hải Phòng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0256,23,Nam,Miền Nam,TP. Hồ Chí Minh,Đi làm,6–12 tháng,3.75,Phát triển cơ bắp
+VN0257,24,Nam,Miền Nam,TP. Hồ Chí Minh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0258,16,Nữ,Miền Nam,TP. Hồ Chí Minh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0259,15,Nam,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0260,21,Nam,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0261,16,Nữ,Miền Bắc,Bắc Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0262,25,Nam,Miền Trung,Nghệ An,Đi làm,6–12 tháng,1.5,Tăng sức mạnh
+VN0263,18,Nam,Miền Trung,Khánh Hòa,Học sinh,Dưới 3 tháng,1.0,"Kỹ năng (muscle-up, planche...)"
+VN0264,16,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,Trên 2 năm,4.0,Tăng sức mạnh
+VN0265,27,Nữ,Miền Nam,Đồng Nai,Đi làm,6–12 tháng,2.25,"Kỹ năng (muscle-up, planche...)"
+VN0266,16,Nam,Miền Nam,Cần Thơ,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0267,18,Nam,Miền Bắc,Quảng Ninh,Học sinh,1–2 năm,1.0,Sức khỏe tổng thể
+VN0268,16,Nam,Miền Nam,Cần Thơ,Học sinh,Dưới 3 tháng,2.5,Sức khỏe tổng thể
+VN0269,16,Nam,Miền Trung,Đà Nẵng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0270,15,Nữ,Miền Trung,Tỉnh/thành khác,Học sinh,Dưới 3 tháng,1.25,Phát triển cơ bắp
+VN0271,15,Nam,Miền Nam,TP. Hồ Chí Minh,Học sinh,3–6 tháng,1.5,Phát triển cơ bắp
+VN0272,17,Nam,Miền Trung,Nghệ An,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0273,15,Nam,Miền Trung,Khánh Hòa,Học sinh,Trên 2 năm,0.5,Giảm căng thẳng
+VN0274,21,Nữ,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0275,22,Nam,Miền Bắc,Hải Phòng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0276,19,Nữ,Miền Trung,Tỉnh/thành khác,Sinh viên,Dưới 3 tháng,3.0,Sức khỏe tổng thể
+VN0277,18,Nữ,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0278,20,Nam,Miền Bắc,Hải Phòng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0279,26,Nữ,Miền Nam,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0280,25,Nữ,Miền Nam,Cần Thơ,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0281,15,Nam,Miền Trung,Đà Nẵng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0282,17,Nữ,Miền Trung,Khánh Hòa,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0283,17,Nam,Miền Trung,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0284,17,Nam,Miền Nam,TP. Hồ Chí Minh,Học sinh,Dưới 3 tháng,3.0,Tăng sức mạnh
+VN0285,21,Khác/Không muốn trả lời,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0286,19,Nam,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0287,15,Nữ,Miền Trung,Đà Nẵng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0288,19,Nam,Miền Trung,Huế,Học sinh,6–12 tháng,2.0,Phát triển cơ bắp
+VN0289,20,Nữ,Miền Trung,Đà Nẵng,Sinh viên,Dưới 3 tháng,4.5,Sức khỏe tổng thể
+VN0290,16,Nam,Miền Nam,TP. Hồ Chí Minh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0291,25,Nam,Miền Trung,Nghệ An,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0292,15,Nam,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0293,27,Nam,Miền Nam,Bình Dương,Đi làm,6–12 tháng,6.0,Khác
+VN0294,16,Nam,Miền Trung,Huế,Sinh viên,1–2 năm,5.0,Sức khỏe tổng thể
+VN0295,25,Nam,Miền Trung,Đà Nẵng,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0296,26,Nam,Miền Trung,Khánh Hòa,Sinh viên,6–12 tháng,6.25,Phát triển cơ bắp
+VN0297,29,Nam,Miền Bắc,Hải Phòng,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0298,24,Nam,Miền Bắc,Tỉnh/thành khác,Đi làm,Trên 2 năm,4.0,Khác
+VN0299,24,Nữ,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0300,22,Nữ,Miền Trung,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0301,24,Nữ,Miền Bắc,Quảng Ninh,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0302,16,Nam,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0303,20,Nữ,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0304,20,Nam,Miền Bắc,Hải Phòng,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0305,25,Nam,Miền Nam,TP. Hồ Chí Minh,Đi làm,Dưới 3 tháng,3.0,Phát triển cơ bắp
+VN0306,19,Nam,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0307,19,Nữ,Miền Nam,Bình Dương,Đi làm,6–12 tháng,3.0,Phát triển cơ bắp
+VN0308,21,Nam,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Dưới 3 tháng,5.25,Phát triển cơ bắp
+VN0309,17,Nam,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0310,16,Khác/Không muốn trả lời,Miền Nam,Tỉnh/thành khác,Học sinh,3–6 tháng,4.0,Khác
+VN0311,20,Nam,Miền Trung,Nghệ An,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0312,19,Nam,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0313,17,Khác/Không muốn trả lời,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0314,18,Nam,Miền Bắc,Hải Phòng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0315,18,Nam,Miền Bắc,Bắc Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0316,18,Nữ,Miền Nam,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0317,19,Nữ,Miền Nam,Cần Thơ,Sinh viên,Dưới 3 tháng,7.5,Sức khỏe tổng thể
+VN0318,22,Nam,Miền Bắc,Hải Phòng,Đi làm,Dưới 3 tháng,3.0,Phát triển cơ bắp
+VN0319,18,Nữ,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0320,28,Nam,Miền Nam,TP. Hồ Chí Minh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0321,27,Nam,Miền Trung,Đà Nẵng,Đi làm,1–2 năm,3.75,Tăng sức mạnh
+VN0322,20,Nam,Miền Trung,Đà Nẵng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0323,18,Nam,Miền Bắc,Quảng Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0324,20,Nữ,Miền Nam,Cần Thơ,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0325,25,Nữ,Miền Trung,Nghệ An,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0326,22,Nam,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0327,24,Nam,Miền Trung,Đà Nẵng,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0328,20,Nam,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0329,21,Nữ,Miền Bắc,Hải Phòng,Sinh viên,6–12 tháng,2.0,Sức khỏe tổng thể
+VN0330,18,Nam,Miền Bắc,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0331,23,Nữ,Miền Nam,Cần Thơ,Đi làm,1–2 năm,6.25,Sức khỏe tổng thể
+VN0332,17,Nam,Miền Trung,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0333,22,Nam,Miền Nam,Bình Dương,Sinh viên,3–6 tháng,4.5,Sức khỏe tổng thể
+VN0334,25,Nữ,Miền Nam,Tỉnh/thành khác,Đi làm,6–12 tháng,2.25,Tăng sức mạnh
+VN0335,16,Nữ,Miền Nam,TP. Hồ Chí Minh,Học sinh,1–2 năm,4.0,Khác
+VN0336,21,Nam,Miền Nam,Bình Dương,Sinh viên,1–2 năm,1.5,Phát triển cơ bắp
+VN0337,16,Nữ,Miền Bắc,Bắc Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0338,23,Khác/Không muốn trả lời,Miền Nam,TP. Hồ Chí Minh,Đi làm,Dưới 3 tháng,3.75,Tăng sức mạnh
+VN0339,16,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0340,27,Nam,Miền Trung,Tỉnh/thành khác,Đi làm,3–6 tháng,4.5,Phát triển cơ bắp
+VN0341,16,Nam,Miền Bắc,Bắc Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0342,28,Nữ,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0343,24,Nam,Miền Trung,Đà Nẵng,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0344,21,Nam,Miền Nam,Cần Thơ,Sinh viên,Dưới 3 tháng,5.25,Khác
+VN0345,24,Nam,Miền Nam,Đồng Nai,Khác,1–2 năm,6.0,Khác
+VN0346,24,Nữ,Miền Nam,Cần Thơ,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0347,28,Nam,Miền Trung,Khánh Hòa,Sinh viên,Trên 2 năm,1.0,Sức khỏe tổng thể
+VN0348,17,Nữ,Miền Trung,Đà Nẵng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0349,21,Nam,Miền Trung,Đà Nẵng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0350,16,Nữ,Miền Bắc,Quảng Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0351,21,Nam,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Dưới 3 tháng,1.0,"Kỹ năng (muscle-up, planche...)"
+VN0352,17,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0353,21,Nữ,Miền Bắc,Hà Nội,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0354,21,Nữ,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0355,19,Nam,Miền Nam,Tỉnh/thành khác,Sinh viên,6–12 tháng,5.0,Giảm căng thẳng
+VN0356,20,Nam,Miền Bắc,Bắc Ninh,Sinh viên,3–6 tháng,3.0,Sức khỏe tổng thể
+VN0357,23,Nữ,Miền Nam,TP. Hồ Chí Minh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0358,24,Nữ,Miền Trung,Tỉnh/thành khác,Khác,Trên 2 năm,2.0,Giảm căng thẳng
+VN0359,20,Nam,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0360,21,Nam,Miền Bắc,Bắc Ninh,Sinh viên,6–12 tháng,1.0,Phát triển cơ bắp
+VN0361,27,Nữ,Miền Nam,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0362,16,Nữ,Miền Trung,Khánh Hòa,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0363,16,Nữ,Miền Nam,TP. Hồ Chí Minh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0364,16,Nam,Miền Bắc,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0365,22,Nam,Miền Trung,Đà Nẵng,Học sinh,Dưới 3 tháng,2.0,Tăng sức mạnh
+VN0366,19,Nữ,Miền Nam,Cần Thơ,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0367,24,Nữ,Miền Bắc,Quảng Ninh,Đi làm,6–12 tháng,9.0,Tăng sức mạnh
+VN0368,22,Nữ,Miền Bắc,Hải Phòng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0369,18,Nam,Miền Bắc,Bắc Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0370,26,Nam,Miền Trung,Đà Nẵng,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0371,23,Nữ,Miền Bắc,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0372,18,Nam,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0373,18,Nữ,Miền Trung,Huế,Học sinh,1–2 năm,2.25,Sức khỏe tổng thể
+VN0374,18,Nam,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0375,16,Nữ,Miền Nam,Cần Thơ,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0376,16,Nữ,Miền Bắc,Bắc Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0377,27,Nam,Miền Nam,Đồng Nai,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0378,19,Nam,Miền Nam,Đồng Nai,Sinh viên,Dưới 3 tháng,0.5,Tăng sức mạnh
+VN0379,19,Nam,Miền Nam,Tỉnh/thành khác,Sinh viên,Dưới 3 tháng,3.0,Phát triển cơ bắp
+VN0380,23,Nam,Miền Trung,Huế,Sinh viên,6–12 tháng,14.0,Phát triển cơ bắp
+VN0381,20,Nam,Miền Trung,Tỉnh/thành khác,Sinh viên,3–6 tháng,0.5,Phát triển cơ bắp
+VN0382,27,Nam,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0383,24,Nữ,Miền Nam,Tỉnh/thành khác,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0384,20,Nam,Miền Nam,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0385,19,Nam,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0386,30,Nam,Miền Bắc,Hải Phòng,Đi làm,Dưới 3 tháng,1.5,Sức khỏe tổng thể
+VN0387,23,Nam,Miền Nam,Cần Thơ,Đi làm,Trên 2 năm,1.0,Phát triển cơ bắp
+VN0388,28,Nam,Miền Bắc,Quảng Ninh,Đi làm,1–2 năm,1.0,Giảm căng thẳng
+VN0389,16,Nam,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0390,25,Nữ,Miền Bắc,Quảng Ninh,Đi làm,1–2 năm,4.5,Phát triển cơ bắp
+VN0391,21,Nam,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0392,16,Nữ,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0393,21,Nam,Miền Bắc,Quảng Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0394,22,Nam,Miền Bắc,Hà Nội,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0395,15,Nữ,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0396,19,Nữ,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0397,25,Nam,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0398,18,Nam,Miền Nam,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0399,19,Nam,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0400,19,Nam,Miền Trung,Khánh Hòa,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0401,18,Nam,Miền Trung,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0402,27,Nam,Miền Bắc,Tỉnh/thành khác,Sinh viên,3–6 tháng,1.5,"Kỹ năng (muscle-up, planche...)"
+VN0403,24,Nam,Miền Nam,TP. Hồ Chí Minh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0404,16,Nam,Miền Bắc,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0405,30,Nữ,Miền Bắc,Hải Phòng,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0406,26,Nữ,Miền Bắc,Hải Phòng,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0407,18,Nam,Miền Nam,Bình Dương,Học sinh,3–6 tháng,4.5,Khác
+VN0408,25,Nam,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0409,16,Nam,Miền Nam,Cần Thơ,Học sinh,Dưới 3 tháng,3.75,Giảm căng thẳng
+VN0410,30,Nam,Miền Nam,Đồng Nai,Sinh viên,1–2 năm,1.5,Phát triển cơ bắp
+VN0411,22,Nữ,Miền Nam,TP. Hồ Chí Minh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0412,22,Nữ,Miền Nam,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0413,16,Nữ,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0414,26,Khác/Không muốn trả lời,Miền Nam,TP. Hồ Chí Minh,Đi làm,3–6 tháng,3.0,Giảm căng thẳng
+VN0415,15,Khác/Không muốn trả lời,Miền Bắc,Bắc Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0416,17,Nữ,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0417,16,Nam,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0418,24,Nam,Miền Nam,Tỉnh/thành khác,Đi làm,1–2 năm,2.5,Phát triển cơ bắp
+VN0419,17,Nam,Miền Nam,TP. Hồ Chí Minh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0420,27,Nam,Miền Nam,Bình Dương,Đi làm,Trên 2 năm,3.0,Phát triển cơ bắp
+VN0421,22,Nam,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0422,15,Nữ,Miền Trung,Khánh Hòa,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0423,15,Nữ,Miền Trung,Khánh Hòa,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0424,15,Nam,Miền Trung,Huế,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0425,21,Nam,Miền Trung,Khánh Hòa,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0426,24,Nam,Miền Trung,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0427,17,Nam,Miền Bắc,Bắc Ninh,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0428,25,Nữ,Miền Bắc,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0429,15,Nam,Miền Nam,Cần Thơ,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0430,24,Nữ,Miền Trung,Huế,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0431,27,Nam,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0432,24,Nam,Miền Nam,Cần Thơ,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0433,22,Nam,Miền Bắc,Hải Phòng,Đi làm,3–6 tháng,6.0,Giảm căng thẳng
+VN0434,25,Nữ,Miền Bắc,Hải Phòng,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0435,15,Nữ,Miền Bắc,Hải Phòng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0436,17,Nam,Miền Nam,Cần Thơ,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0437,16,Nữ,Miền Bắc,Hải Phòng,Học sinh,1–2 năm,7.5,Phát triển cơ bắp
+VN0438,20,Nam,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0439,23,Nữ,Miền Nam,Tỉnh/thành khác,Đi làm,6–12 tháng,5.0,Phát triển cơ bắp
+VN0440,21,Nam,Miền Nam,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0441,25,Nam,Miền Bắc,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0442,16,Nữ,Miền Bắc,Hà Nội,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0443,23,Nam,Miền Bắc,Bắc Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0444,17,Nam,Miền Bắc,Hải Phòng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0445,18,Nam,Miền Bắc,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0446,22,Nam,Miền Nam,Cần Thơ,Đi làm,3–6 tháng,2.0,Sức khỏe tổng thể
+VN0447,30,Nữ,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0448,21,Nữ,Miền Nam,Đồng Nai,Sinh viên,Dưới 3 tháng,1.5,Phát triển cơ bắp
+VN0449,15,Nữ,Miền Nam,Cần Thơ,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0450,21,Nam,Miền Bắc,Bắc Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0451,15,Nam,Miền Nam,Đồng Nai,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0452,26,Nam,Miền Nam,TP. Hồ Chí Minh,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0453,22,Nam,Miền Nam,Đồng Nai,Đi làm,6–12 tháng,6.0,Khác
+VN0454,17,Nam,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0455,16,Nữ,Miền Trung,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0456,17,Nữ,Miền Bắc,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0457,30,Nữ,Miền Bắc,Quảng Ninh,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0458,19,Nam,Miền Trung,Đà Nẵng,Sinh viên,Trên 2 năm,2.0,Sức khỏe tổng thể
+VN0459,24,Nam,Miền Nam,Tỉnh/thành khác,Sinh viên,Dưới 3 tháng,0.67,Tăng sức mạnh
+VN0460,21,Nam,Miền Trung,Huế,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0461,21,Nam,Miền Nam,Đồng Nai,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0462,16,Nam,Miền Nam,Tỉnh/thành khác,Học sinh,6–12 tháng,3.0,Tăng sức mạnh
+VN0463,28,Nam,Miền Bắc,Tỉnh/thành khác,Đi làm,Dưới 3 tháng,5.0,Tăng sức mạnh
+VN0464,18,Nam,Miền Trung,Đà Nẵng,Học sinh,Dưới 3 tháng,3.0,Tăng sức mạnh
+VN0465,21,Nữ,Miền Nam,Bình Dương,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0466,22,Nam,Miền Nam,Cần Thơ,Sinh viên,Dưới 3 tháng,7.0,Tăng sức mạnh
+VN0467,22,Nữ,Miền Trung,Nghệ An,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0468,28,Nam,Miền Bắc,Hải Phòng,Khác,Chưa từng tập,0.0,Chưa xác định
+VN0469,16,Nam,Miền Nam,Đồng Nai,Sinh viên,6–12 tháng,2.0,Khác
+VN0470,20,Nam,Miền Bắc,Tỉnh/thành khác,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0471,19,Nam,Miền Nam,Bình Dương,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0472,20,Nam,Miền Bắc,Quảng Ninh,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0473,16,Nam,Miền Bắc,Quảng Ninh,Học sinh,3–6 tháng,5.0,"Kỹ năng (muscle-up, planche...)"
+VN0474,16,Nữ,Miền Trung,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0475,18,Nam,Miền Nam,Bình Dương,Sinh viên,1–2 năm,4.5,Tăng sức mạnh
+VN0476,18,Nam,Miền Nam,Bình Dương,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0477,19,Nam,Miền Trung,Nghệ An,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0478,21,Nam,Miền Nam,Đồng Nai,Sinh viên,6–12 tháng,1.67,Sức khỏe tổng thể
+VN0479,21,Nam,Miền Trung,Nghệ An,Học sinh,Trên 2 năm,3.75,"Kỹ năng (muscle-up, planche...)"
+VN0480,19,Nam,Miền Trung,Khánh Hòa,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0481,19,Khác/Không muốn trả lời,Miền Trung,Khánh Hòa,Sinh viên,1–2 năm,8.0,"Kỹ năng (muscle-up, planche...)"
+VN0482,17,Nữ,Miền Bắc,Hải Phòng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0483,21,Nữ,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0484,18,Nam,Miền Bắc,Hải Phòng,Sinh viên,1–2 năm,3.0,Phát triển cơ bắp
+VN0485,15,Nam,Miền Nam,Đồng Nai,Học sinh,Trên 2 năm,3.0,Khác
+VN0486,19,Nữ,Miền Bắc,Hà Nội,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0487,20,Nam,Miền Nam,Bình Dương,Sinh viên,Dưới 3 tháng,5.0,Sức khỏe tổng thể
+VN0488,17,Nam,Miền Trung,Tỉnh/thành khác,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0489,21,Nam,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0490,21,Nữ,Miền Trung,Khánh Hòa,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0491,22,Nữ,Miền Bắc,Hà Nội,Sinh viên,Trên 2 năm,1.0,Sức khỏe tổng thể
+VN0492,22,Nữ,Miền Nam,Cần Thơ,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0493,22,Nữ,Miền Nam,Bình Dương,Sinh viên,6–12 tháng,3.75,Tăng sức mạnh
+VN0494,18,Nam,Miền Nam,Cần Thơ,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0495,24,Nữ,Miền Trung,Tỉnh/thành khác,Đi làm,Chưa từng tập,0.0,Chưa xác định
+VN0496,20,Nam,Miền Nam,Đồng Nai,Sinh viên,Chưa từng tập,0.0,Chưa xác định
+VN0497,19,Nữ,Miền Nam,TP. Hồ Chí Minh,Sinh viên,1–2 năm,4.0,Tăng sức mạnh
+VN0498,21,Nam,Miền Nam,Đồng Nai,Sinh viên,1–2 năm,7.5,Giảm căng thẳng
+VN0499,18,Khác/Không muốn trả lời,Miền Trung,Đà Nẵng,Học sinh,Chưa từng tập,0.0,Chưa xác định
+VN0500,20,Nam,Miền Nam,Đồng Nai,Sinh viên,Dưới 3 tháng,0.33,"Kỹ năng (muscle-up, planche...)"
