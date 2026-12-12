@@ -1,86 +1,83 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
-from config import Config
-from app import menu
+from utils import setup_page, load_data, page_header, plotly_layout, note
 
-st.set_page_config(page_title="Biểu đồ trực quan", page_icon="📈", layout="wide")
-menu()
-
-st.title("📈 Trực quan hóa dữ liệu tập luyện Calisthenics")
-
-@st.cache_data
-def load_clean_data():
-    df = pd.read_csv(Config.TRAIN_PATH)
-    df = df[df["Muc_tieu_tap_luyen"] != "Chưa xác định"]
-    df = df[~((df["Tuoi"] < 18) & (df["Tinh_trang_hoc_tap_lam_viec"] == "Đi làm"))]
-    return df.reset_index(drop=True)
-
+setup_page("Thư viện biểu đồ", "📈")
+page_header(
+    "BÀI VIẾT · TRỰC QUAN HÓA",
+    "Thư viện biểu đồ tập luyện",
+    "Khám phá phân bố độ tuổi, giới tính, khu vực, mục tiêu và thời lượng tập luyện. "
+    "Các bộ lọc cho phép quan sát từng khu vực hoặc nhóm tuổi."
+)
 try:
-    df = load_clean_data()
-except FileNotFoundError:
-    st.error(f"Không tìm thấy file dữ liệu tại `{Config.TRAIN_PATH}`.")
+    df = load_data(clean=True)
+except Exception as exc:
+    st.error(f"Không thể tải dữ liệu: {exc}")
+    st.stop()
+if df.empty:
+    st.warning("Không có dữ liệu hợp lệ.")
     st.stop()
 
-# Bộ lọc tương tác trên giao diện
-st.sidebar.header("Bộ lọc biểu đồ")
-selected_region = st.sidebar.multiselect(
-    "Chọn Khu vực:",
-    options=df["Khu_vuc"].unique(),
-    default=df["Khu_vuc"].unique()
-)
-df_filtered = df[df["Khu_vuc"].isin(selected_region)]
+st.markdown("## Bộ lọc dữ liệu")
+f1,f2 = st.columns(2)
+regions = sorted(df["Khu_vuc"].dropna().unique().tolist())
+selected_regions = f1.multiselect("Khu vực", regions, default=regions)
+age_min, age_max = int(df.Tuoi.min()), int(df.Tuoi.max())
+age_range = f2.slider("Khoảng tuổi", age_min, age_max, (age_min, age_max))
+filtered = df[df["Khu_vuc"].isin(selected_regions) & df["Tuoi"].between(*age_range)]
+if filtered.empty:
+    st.info("Không có bản ghi phù hợp với bộ lọc.")
+    st.stop()
 
-# Biểu đồ 1: Phân bố độ tuổi (Line chart như trong notebook)
-st.subheader("1. Phân bố số người tập theo độ tuổi")
-age_dist = df_filtered["Tuoi"].value_counts().sort_index().reset_index()
-age_dist.columns = ["Tuoi", "So_nguoi"]
+m1,m2,m3 = st.columns(3)
+m1.metric("Số mẫu đang xem", len(filtered))
+m2.metric("Tuổi trung bình", f"{filtered.Tuoi.mean():.1f}")
+m3.metric("Giờ tập TB/tuần", f"{filtered.Tong_gio_tap_moi_tuan.mean():.2f}")
 
-fig_age = px.line(
-    age_dist,
-    x="Tuoi",
-    y="So_nguoi",
-    markers=True,
-    title="Phân bố độ tuổi người tham gia khảo sát",
-    labels={"Tuoi": "Tuổi", "So_nguoi": "Số người"}
-)
-st.plotly_chart(fig_age, use_container_width=True)
+st.markdown("## 1. Phân bố nhân khẩu học")
+c1,c2 = st.columns(2)
+with c1:
+    age = filtered["Tuoi"].value_counts().sort_index().rename_axis("Tuổi").reset_index(name="Số người")
+    fig = px.line(age, x="Tuổi", y="Số người", markers=True, title="Số người tham gia theo độ tuổi")
+    st.plotly_chart(plotly_layout(fig), use_container_width=True)
+with c2:
+    gender = filtered["Gioi_tinh"].value_counts().rename_axis("Giới tính").reset_index(name="Số người")
+    fig = px.pie(gender, names="Giới tính", values="Số người", hole=.4, title="Cơ cấu giới tính")
+    st.plotly_chart(plotly_layout(fig), use_container_width=True)
 
-# Biểu đồ 2 & 3: Mục tiêu tập luyện & Thời gian tập theo kinh nghiệm
-col1, col2 = st.columns(2)
+st.markdown("## 2. Khu vực và mục tiêu tập luyện")
+c1,c2 = st.columns(2)
+with c1:
+    region = filtered["Khu_vuc"].value_counts().rename_axis("Khu vực").reset_index(name="Số người")
+    fig = px.bar(region, x="Khu vực", y="Số người", color="Khu vực", title="Số người theo khu vực")
+    st.plotly_chart(plotly_layout(fig), use_container_width=True)
+with c2:
+    goal = filtered["Muc_tieu_tap_luyen"].value_counts().rename_axis("Mục tiêu").reset_index(name="Số người")
+    fig = px.bar(goal, x="Số người", y="Mục tiêu", orientation="h", color="Mục tiêu", title="Mục tiêu tập luyện")
+    st.plotly_chart(plotly_layout(fig), use_container_width=True)
 
-with col1:
-    st.subheader("2. Tỷ lệ mục tiêu tập luyện")
-    fig_goal = px.pie(
-        df_filtered,
-        names="Muc_tieu_tap_luyen",
-        title="Cơ cấu mục tiêu tập luyện",
-        hole=0.35
-    )
-    st.plotly_chart(fig_goal, use_container_width=True)
+st.markdown("## 3. Kinh nghiệm và thời lượng tập")
+c1,c2 = st.columns(2)
+with c1:
+    exp = filtered.groupby("Kinh_nghiem_tap", as_index=False)["Tong_gio_tap_moi_tuan"].mean()
+    exp = exp.sort_values("Tong_gio_tap_moi_tuan", ascending=False)
+    fig = px.bar(exp, x="Kinh_nghiem_tap", y="Tong_gio_tap_moi_tuan", color="Kinh_nghiem_tap",
+                 labels={"Kinh_nghiem_tap":"Kinh nghiệm","Tong_gio_tap_moi_tuan":"Giờ/tuần"},
+                 title="Giờ tập trung bình theo kinh nghiệm")
+    st.plotly_chart(plotly_layout(fig), use_container_width=True)
+with c2:
+    fig = px.histogram(filtered, x="Tong_gio_tap_moi_tuan", nbins=16,
+                       labels={"Tong_gio_tap_moi_tuan":"Tổng giờ tập/tuần"},
+                       title="Phân bố tổng giờ tập mỗi tuần")
+    st.plotly_chart(plotly_layout(fig), use_container_width=True)
 
-with col2:
-    st.subheader("3. Giờ tập trung bình theo kinh nghiệm")
-    exp_avg = df_filtered.groupby("Kinh_nghiem_tap")["Tong_gio_tap_moi_tuan"].mean().reset_index()
-    fig_exp = px.bar(
-        exp_avg,
-        x="Kinh_nghiem_tap",
-        y="Tong_gio_tap_moi_tuan",
-        color="Kinh_nghiem_tap",
-        title="Số giờ tập trung bình/tuần theo thâm niên",
-        labels={"Kinh_nghiem_tap": "Kinh nghiệm tập", "Tong_gio_tap_moi_tuan": "Giờ tập TB / tuần"}
-    )
-    st.plotly_chart(fig_exp, use_container_width=True)
-
-# Biểu đồ 4: Scatter plot Tuổi vs Tổng giờ tập kèm đường xu hướng OLS (Hồi quy)
-st.subheader("4. Mối quan hệ giữa Tuổi và Thời gian tập mỗi tuần")
-fig_scatter = px.scatter(
-    df_filtered,
-    x="Tuoi",
-    y="Tong_gio_tap_moi_tuan",
-    color="Gioi_tinh",
-    trendline="ols",
-    title="Biểu đồ phân tán & đường hồi quy tuyến tính (Tuổi vs Giờ tập)",
-    labels={"Tuoi": "Tuổi", "Tong_gio_tap_moi_tuan": "Tổng giờ tập mỗi tuần", "Gioi_tinh": "Giới tính"}
-)
-st.plotly_chart(fig_scatter, use_container_width=True)
+st.markdown("## 4. Mối liên hệ giữa tuổi và thời gian tập")
+fig = px.scatter(filtered, x="Tuoi", y="Tong_gio_tap_moi_tuan", color="Gioi_tinh",
+                 hover_data=["Khu_vuc","Kinh_nghiem_tap"],
+                 labels={"Tuoi":"Tuổi","Tong_gio_tap_moi_tuan":"Giờ tập/tuần","Gioi_tinh":"Giới tính"},
+                 title="Tuổi và tổng thời gian tập mỗi tuần")
+st.plotly_chart(plotly_layout(fig, 440), use_container_width=True)
+corr = filtered["Tuoi"].corr(filtered["Tong_gio_tap_moi_tuan"])
+st.write(f"Hệ số tương quan Pearson giữa tuổi và giờ tập: **{corr:.4f}**." if pd.notna(corr) else "Không đủ biến thiên để tính tương quan.")
+note("Bộ lọc chỉ thay đổi tập con đang hiển thị. Các biểu đồ mô tả dữ liệu khảo sát, không chứng minh quan hệ nhân quả.")

@@ -1,14 +1,11 @@
-import os
+from pathlib import Path
 
 class Config:
-    ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
-
-    CHECKPOINT_DIR = os.path.join(ROOT_DIR, "checkpoints")
-    MODEL_PATH = os.path.join(CHECKPOINT_DIR, "model-lr.pkl")
-    LOG_PATH = os.path.join(CHECKPOINT_DIR, "model-log.log")
-
-    # Dùng đường dẫn tuyệt đối theo vị trí config.py để chạy ổn định trên Streamlit Cloud.
-    TRAIN_PATH = os.path.join(ROOT_DIR, "data", "lettuce_dataset.csv")
-    TEST_PATH = os.path.join(ROOT_DIR, "data", "unseen_data.csv")
-
-    IMG_DIR = os.path.join(ROOT_DIR, "images")
+    ROOT_DIR = Path(__file__).resolve().parent
+    DATA_DIR = ROOT_DIR / "data"
+    TRAIN_PATH = DATA_DIR / "test.csv"
+    TEST_PATH = DATA_DIR / "unseen_data.csv"
+    CHECKPOINT_DIR = ROOT_DIR / "checkpoints"
+    MODEL_PATH = CHECKPOINT_DIR / "model-lr.pkl"
+    LOG_PATH = CHECKPOINT_DIR / "model-log.log"
+    IMG_DIR = ROOT_DIR / "images"
