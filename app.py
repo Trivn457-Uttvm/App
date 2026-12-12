@@ -5,11 +5,12 @@ from config import Config
 
 
 def menu():
-    st.sidebar.page_link("app.py")
-    st.sidebar.page_link("pages/phantichdulieu.py")
-    st.sidebar.page_link("pages/bieudo.py")
-    st.sidebar.page_link("pages/dudoan.py")
-    st.sidebar.page_link("pages/khaosat.py")
+    st.sidebar.page_link("app.py", label="Home Page")
+    st.sidebar.page_link("pages/phantichdulieu.py", label="Phân tích tập dữ liệu")
+    st.sidebar.page_link("pages/bieudo.py", label="Thêm dữ liệu dự đoán")
+    st.sidebar.page_link("pages/dudoan.py", label="Phân tích dự đoán")
+    st.sidebar.page_link("pages/khaosat.py", label="Khảo sát")
+
 
 if __name__ == "__main__":
     st.set_page_config(
