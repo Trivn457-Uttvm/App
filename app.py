@@ -11,6 +11,7 @@ def menu():
     st.sidebar.page_link("pages/dudoan.py", label="Phân tích dự đoán")
     st.sidebar.page_link("pages/khaosat.py", label="Khảo sát")
 
+
 if __name__ == "__main__":
     st.set_page_config(
         page_title="Lettuce Multipage Tracker",
