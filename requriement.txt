@@ -1,5 +1,8 @@
-numpy
-pandas
-plotly
-scikit_learn
 streamlit
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
+seaborn
+statsmodels
