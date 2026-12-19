@@ -58,15 +58,41 @@ with c2:
     st.plotly_chart(plotly_layout(fig), use_container_width=True)
 
 st.markdown("## 3. Kinh nghiệm và thời lượng tập")
-c1 = st.columns(1)
-with c1:
-    exp = filtered.groupby("Kinh_nghiem_tap", as_index=False)["Tong_gio_tap_moi_tuan"].mean()
-    exp = exp.sort_values("Tong_gio_tap_moi_tuan", ascending=False)
-    fig = px.bar(exp, x="Kinh_nghiem_tap", y="Tong_gio_tap_moi_tuan", color="Kinh_nghiem_tap",
-                 labels={"Kinh_nghiem_tap":"Kinh nghiệm","Tong_gio_tap_moi_tuan":"Giờ/tuần"},
-                 title="Giờ tập trung bình theo kinh nghiệm")
-    st.plotly_chart(plotly_layout(fig), use_container_width=True)
+st.markdown("## 3. Kinh nghiệm và thời lượng tập")
 
+c1, c2 = st.columns(2)
+
+with c1:
+    # Tính số giờ tập trung bình theo kinh nghiệm
+    exp = (
+        filtered.groupby("Kinh_nghiem_tap", as_index=False)
+        ["Tong_gio_tap_moi_tuan"]
+        .mean()
+    )
+
+    # Sắp xếp từ cao xuống thấp
+    exp = exp.sort_values(
+        "Tong_gio_tap_moi_tuan",
+        ascending=False
+    )
+
+    # Tạo biểu đồ
+    fig = px.bar(
+        exp,
+        x="Kinh_nghiem_tap",
+        y="Tong_gio_tap_moi_tuan",
+        color="Kinh_nghiem_tap",
+        labels={
+            "Kinh_nghiem_tap": "Kinh nghiệm",
+            "Tong_gio_tap_moi_tuan": "Giờ/tuần"
+        },
+        title="Giờ tập trung bình theo kinh nghiệm"
+    )
+
+    st.plotly_chart(
+        plotly_layout(fig),
+        use_container_width=True
+    )
 
 st.markdown("## 4. Mối liên hệ giữa tuổi và thời gian tập")
 fig = px.scatter(filtered, x="Tuoi", y="Tong_gio_tap_moi_tuan", color="Gioi_tinh",
