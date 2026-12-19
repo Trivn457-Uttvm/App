@@ -57,7 +57,7 @@ with c2:
     fig = px.bar(goal, x="Số người", y="Mục tiêu", orientation="h", color="Mục tiêu", title="Mục tiêu tập luyện")
     st.plotly_chart(plotly_layout(fig), use_container_width=True)
 
-st.markdown("## 3. Kinh nghiệm và thời lượng tập")
+
 st.markdown("## 3. Kinh nghiệm và thời lượng tập")
 
 c1, c2 = st.columns(2)
