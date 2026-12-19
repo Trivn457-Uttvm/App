@@ -58,7 +58,7 @@ with c2:
     st.plotly_chart(plotly_layout(fig), use_container_width=True)
 
 st.markdown("## 3. Kinh nghiệm và thời lượng tập")
-c1 = st.columns(2)
+c1 = st.columns(1)
 with c1:
     exp = filtered.groupby("Kinh_nghiem_tap", as_index=False)["Tong_gio_tap_moi_tuan"].mean()
     exp = exp.sort_values("Tong_gio_tap_moi_tuan", ascending=False)
